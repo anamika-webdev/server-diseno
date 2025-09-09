@@ -1,0 +1,43 @@
+# Add these lines to your .gitignore file to handle uploads properly
+
+# Uploaded files (keep structure but ignore content)
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Or if you want to track uploads in development
+# /public/uploads/custom-designs/*
+# !/public/uploads/custom-designs/.gitkeep
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Next.js build output
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
